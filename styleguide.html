@@ -1,0 +1,480 @@
+[slides]
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mediprise Tech Brand Style Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;700&family=Rubik:wght@400;500&family=Encode+Sans:wght@400;700&family=Source+Sans+Pro:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* 1. CORE DESIGN PRINCIPLES & SETUP */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #111;
+            display: grid;
+            gap: 40px;
+            grid-template-columns: 1fr;
+            place-items: center;
+            padding: 40px 0;
+            font-family: 'Source Sans Pro', sans-serif;
+        }
+
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            background-color: #000;
+            color: #fff;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            padding: 60px;
+            border-radius: 0; /* McKinsey style: Sharp or subtle */
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+        }
+
+        /* Consistent Decorative Background Element */
+        .slide-container::before {
+            content: '';
+            position: absolute;
+            top: -100px;
+            right: -100px;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(0, 229, 255, 0.1) 0%, transparent 70%);
+            z-index: 0;
+        }
+
+        .slide-container::after {
+            content: '';
+            position: absolute;
+            bottom: 40px;
+            left: 60px;
+            right: 60px;
+            height: 1px;
+            background: rgba(255, 255, 255, 0.1);
+            z-index: 1;
+        }
+
+        .slide-container > * {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* TYPOGRAPHY */
+        h1 {
+            font-family: 'Overpass', sans-serif;
+            font-size: 80px;
+            font-weight: 700;
+            line-height: 1.1;
+            color: #fff;
+        }
+
+        .slide-title {
+            font-family: 'Encode Sans', sans-serif;
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 40px;
+            text-align: left;
+            color: #00E5FF; /* Accent color */
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        p, li, td, th {
+            font-size: 20px;
+            line-height: 1.6;
+            color: #ccc;
+        }
+
+        .accent-text {
+            color: #00E5FF;
+        }
+
+        .content-area {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            width: 100%;
+        }
+
+        /* LAYOUTS */
+        .title-layout {
+            text-align: center;
+            justify-content: center;
+            height: 100%;
+        }
+
+        .title-layout h1 span {
+            color: #00E5FF;
+        }
+
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .image-wrapper {
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: #0a0a0a;
+            height: 400px;
+        }
+
+        .image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .two-column.tiled > div {
+            background: #0a0a0a;
+            padding: 40px;
+            border-radius: 16px;
+            border: 1px solid rgba(0, 229, 255, 0.2);
+        }
+
+        .tiled-content {
+            display: flex;
+            gap: 30px;
+            width: 100%;
+        }
+
+        .tile {
+            flex: 1;
+            background: #0a0a0a;
+            padding: 30px;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            text-align: center;
+        }
+
+        .tile .icon {
+            font-size: 40px;
+            color: #00E5FF;
+            margin-bottom: 20px;
+        }
+
+        .highlight-numbers-layout {
+            display: flex;
+            align-items: center;
+            gap: 80px;
+        }
+
+        .number-box {
+            text-align: center;
+        }
+
+        .number {
+            font-size: 140px;
+            font-weight: 700;
+            color: #00E5FF;
+            font-family: 'Overpass', sans-serif;
+            line-height: 1;
+        }
+
+        .table-layout table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .table-layout th {
+            text-align: left;
+            padding: 20px;
+            background: #00E5FF;
+            color: #000;
+            font-family: 'Encode Sans', sans-serif;
+        }
+
+        .table-layout td {
+            padding: 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Typography Example Blocks */
+        .type-specimen {
+            background: #111;
+            padding: 30px;
+            border-radius: 12px;
+            border-left: 4px solid #00E5FF;
+            margin-bottom: 20px;
+        }
+
+        .overpass { font-family: 'Overpass', sans-serif; }
+        .rubik { font-family: 'Rubik', sans-serif; }
+        .encode { font-family: 'Encode Sans', sans-serif; }
+        .source { font-family: 'Source Sans Pro', sans-serif; }
+
+        /* Bleed Image Layout */
+        .slide-container.bleed-image-layout {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            padding: 0;
+            align-items: start;
+        }
+
+        .bleed-image-layout .content-container {
+            padding: 60px;
+        }
+
+        .bleed-image-side {
+            width: 100%;
+            height: 720px;
+            object-fit: cover;
+        }
+
+        .section-title-layout {
+            text-align: center;
+            justify-content: center;
+            height: 100%;
+        }
+
+        .section-title-layout hr {
+            width: 100px;
+            height: 4px;
+            background: #00E5FF;
+            border: none;
+            margin: 20px auto;
+        }
+
+        .bullet-list ul {
+            list-style: none;
+        }
+
+        .bullet-list li {
+            position: relative;
+            padding-left: 40px;
+            margin-bottom: 25px;
+        }
+
+        .bullet-list li i {
+            position: absolute;
+            left: 0;
+            top: 5px;
+            color: #00E5FF;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="slide-container" id="slide1">
+        <div class="title-layout content-area">
+            <h1>Mediprise Tech<br><span>Brand Identity</span></h1>
+            <p style="margin-top: 30px; font-size: 24px; color: #888;">Engineering the Future of Global Healthcare Excellence</p>
+        </div>
+    </div>
+
+    <div class="slide-container" id="slide2">
+        <div class="section-title-layout content-area">
+            <h2 style="font-size: 60px;">The Visual Mark</h2>
+            <hr>
+            <p>A synthesis of medical tradition and technical innovation.</p>
+        </div>
+    </div>
+
+    <div class="slide-container" id="slide3">
+        <h2 class="slide-title">The Primary Logo</h2>
+        <div class="content-area">
+            <div class="two-column">
+                <div>
+                    <h3 class="overpass" style="font-size: 32px; color: #fff; margin-bottom: 20px;">The Circuit Star</h3>
+                    <p>Our logo reimagines the "Star of Life" through the lens of modern informatics. The integrated circuit nodes represent our commitment to data-driven health outcomes.</p>
+                    <p style="margin-top: 20px;"><strong class="accent-text">Best Use:</strong> White or light gray backgrounds to ensure maximum contrast for the deep navy tones.</p>
+                </div>
+                <div class="image-wrapper">
+                    <img src="http://googleusercontent.com/image_collection/image_retrieval/14028882904378877266" alt="Mediprise Tech Primary Logo">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container" id="slide4" style="background-color: #050505;">
+        <h2 class="slide-title">Dark Mode Excellence</h2>
+        <div class="content-area">
+            <div class="two-column tiled">
+                <div>
+                    <h3 class="overpass" style="color: #00E5FF;">Luminous Interface</h3>
+                    <p>For high-tech interfaces and digital dashboards, the logo transitions into a glowing cyan state, emphasizing the digital-first nature of Mediprise Tech.</p>
+                </div>
+                <div class="image-wrapper" style="height: 350px;">
+                    <img src="http://googleusercontent.com/image_collection/image_retrieval/4498115985660213514" alt="Mediprise Tech Glowing Logo">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container" id="slide5">
+        <h2 class="slide-title">The Color Architecture</h2>
+        <div class="content-area">
+            <div class="highlight-numbers-layout">
+                <div class="number-box">
+                    <div class="number">#00E5FF</div>
+                    <p style="color: #00E5FF; font-weight: 700;">ELECTRIC CYAN</p>
+                </div>
+                <div>
+                    <h3 class="encode" style="font-size: 32px; margin-bottom: 20px;">The New Accent</h3>
+                    <p>We've introduced <span class="accent-text">Electric Cyan</span> as our core accent color. It represents speed, energy, and the precision of electronic health records.</p>
+                    <p style="margin-top: 15px;">It provides a stark, modern contrast to our traditional medical navy, ensuring digital accessibility and visual hierarchy.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container" id="slide6">
+        <h2 class="slide-title">Palette Specifications</h2>
+        <div class="content-area">
+            <div class="table-layout">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Color Name</th>
+                            <th>HEX Code</th>
+                            <th>RGB Value</th>
+                            <th>Application</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Primary Midnight</strong></td>
+                            <td>#001B35</td>
+                            <td>(0, 27, 53)</td>
+                            <td>Main branding, deep backgrounds</td>
+                        </tr>
+                        <tr>
+                            <td class="accent-text"><strong>Electric Cyan</strong></td>
+                            <td>#00E5FF</td>
+                            <td>(0, 229, 255)</td>
+                            <td>Action buttons, data highlights</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Tech Slate</strong></td>
+                            <td>#DAFFDE</td>
+                            <td>(218, 255, 222)</td>
+                            <td>Secondary text, soft UI elements</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container" id="slide7">
+        <h2 class="slide-title">Typography: Technical Pair</h2>
+        <div class="content-area">
+            <div class="two-column">
+                <div>
+                    <div class="type-specimen">
+                        <h3 class="overpass" style="font-weight: 700; color: #fff;">Overpass Bold</h3>
+                        <p class="overpass">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>0123456789</p>
+                    </div>
+                    <div class="type-specimen" style="border-left-color: #fff;">
+                        <h3 class="rubik" style="font-weight: 400; color: #fff;">Rubik Regular</h3>
+                        <p class="rubik">Used for technical interfaces and clear screen legibility.</p>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="overpass" style="color: #00E5FF; margin-bottom: 15px;">Interface Precision</h3>
+                    <p>The Overpass/Rubik combination is optimized for our software products. Overpass provides a geometric, structured feel for headers, while Rubik’s rounded corners soften the technical edge for body copy.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container" id="slide8">
+        <h2 class="slide-title">Typography: Corporate Pair</h2>
+        <div class="content-area">
+            <div class="tiled-content">
+                <div class="tile">
+                    <h3 class="encode" style="color: #00E5FF; font-size: 28px;">Encode Sans</h3>
+                    <p class="encode" style="font-size: 16px;">STRATEGIC REPORTS & INVESTOR DEKS</p>
+                    <div style="margin-top: 20px; text-align: left;">
+                        <p class="encode" style="font-size: 24px; color: #fff; font-weight: 700;">Executive Authority</p>
+                        <p class="source">Encode Sans conveys stability and professional trust in all high-level communications.</p>
+                    </div>
+                </div>
+                <div class="tile">
+                    <h3 class="source" style="color: #fff; font-size: 28px;">Source Sans Pro</h3>
+                    <p class="source" style="font-size: 16px;">HIGH-LEGIBILITY BODY COPY</p>
+                    <div style="margin-top: 20px; text-align: left;">
+                        <p class="source" style="font-size: 20px; color: #ccc;">Optimized for Reading</p>
+                        <p class="source">As our primary corporate typeface, it ensures a smooth reading experience across long documents.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container" id="slide9">
+        <h2 class="slide-title">Brand Value Pillars</h2>
+        <div class="content-area">
+            <div class="tiled-content">
+                <div class="tile">
+                    <div class="icon"><i class="fa-solid fa-microchip"></i></div>
+                    <h3 class="overpass">Innovation</h3>
+                    <p>Pushing the boundaries of what is possible in clinical informatics.</p>
+                </div>
+                <div class="tile">
+                    <div class="icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3 class="overpass">Reliability</h3>
+                    <p>A foundation of trust built on secure, validated health data systems.</p>
+                </div>
+                <div class="tile">
+                    <div class="icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <h3 class="overpass">Humanity</h3>
+                    <p>Technical excellence always serving the patient at the center.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container" id="slide10">
+        <h2 class="slide-title">Usage & Best Practices</h2>
+        <div class="content-area">
+            <div class="bullet-list">
+                <ul>
+                    <li><i class="fa-solid fa-circle-check"></i> Always maintain a minimum clear space equal to the height of the inner circuit node.</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Use the Electric Cyan accent for call-to-action elements only to maintain visual focus.</li>
+                    <li><i class="fa-solid fa-circle-xmark" style="color: #ff5555;"></i> Do not stretch or distort the logo proportions under any circumstances.</li>
+                    <li><i class="fa-solid fa-circle-xmark" style="color: #ff5555;"></i> Do not use the Primary Navy logo on backgrounds darker than 50% gray.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container bleed-image-layout" id="slide11">
+        <div class="content-container">
+            <h2 class="slide-title">Brand in Action</h2>
+            <div class="content-area">
+                <h3 class="overpass" style="color: #fff; margin-bottom: 20px;">Digital Integration</h3>
+                <p>When applied to our flagship dashboard systems, the Mediprise Tech brand identity creates a high-trust, low-friction user experience.</p>
+                <p>The use of #00E5FF allows for immediate identification of critical health alerts and data trends within complex medical environments.</p>
+            </div>
+        </div>
+        <div>
+            <img src="http://googleusercontent.com/image_collection/image_retrieval/7601688516470858259" class="bleed-image-side" alt="Application Mockup">
+        </div>
+    </div>
+
+    <div class="slide-container" id="slide12">
+        <div class="title-layout content-area">
+            <h1 class="accent-text">Q&A</h1>
+            <p style="margin-top: 30px; font-size: 24px; color: #fff;">brand-team@mediprisetech.com</p>
+            <p style="margin-top: 10px; color: #666;">Mediprise Tech Internal Resource - Confidential</p>
+        </div>
+    </div>
+
+</body>
+</html>
+
